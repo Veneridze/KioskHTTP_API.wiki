@@ -1,0 +1,181 @@
+# Авторизация
+
+- `type` = kiosk
+- `mode` = auth
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+{
+   "status": true
+}
+```
+# Базовая информация
+- `type` = kiosk
+- `mode` = basic
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+{
+    "name": "Семёновская",
+    "number": 5,
+    "week": "even",
+    "terminal": {
+        "count": 2,
+        "work": 1
+    },
+    "tv": {
+        "count": 2,
+        "work": 1
+    },
+    "hokkey": {
+        "count": 2
+    }
+}
+```
+
+# Расписание звонков
+- `type` = kiosk
+- `mode` = calls
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+[
+    {
+      "number": 1,
+      "first_start": "09:00",
+      "first_end": "09:45",
+      "second_start": "09:55",
+      "second_end": "10:40"
+    },
+    {
+      "number": 2,
+      "first_start": "11:00",
+      "first_end": "11:45",
+      "second_start": "11:55",
+      "second_end": "12:40"
+    },
+    {
+      "number": 3,
+      "first_start": "13:00",
+      "first_end": "13:45",
+      "second_start": "14:05",
+      "second_end": "14:50"
+    },
+    {
+      "number": 4,
+      "first_start": "15:10",
+      "first_end": "15:55",
+      "second_start": "16:05",
+      "second_end": "16:50"
+    }
+  ]
+```
+
+# Список новостей
+
+- `type` = kiosk
+- `mode` = news
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+[
+    {
+        "id": 51,
+        "title": "Тестовая новость",
+        "short": "Краткое описание"
+    },
+    {
+        "id": 52,
+        "title": "Тестовая новость1",
+        "short": "Краткое описание1"
+    },
+    {
+        "id": 53,
+        "title": "Тестовая новость2",
+        "short": "Краткое описание2"
+    }
+]
+```
+# Список баннеров
+
+- `type` = kiosk
+- `mode` = banners
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+[
+    "testbanner123",
+    "stdusovet",
+    "terminal"
+]
+```
+# Расписание групп
+- `type` = kiosk
+- `mode` = timetable
+- `op` = номер плошадки
+- `pass` = пароль
+
+JSON - Ответ от сервера:
+
+```json
+[{
+        "name": "3-ОИБТС9-8",
+        "today": [{
+                "number": 1,
+                "title": "Основы программирования",
+                "cab": 123,
+                "teacher": "Иванов И.И."
+            },
+            {
+                "number": 2,
+                "title": "Информационная безопасность",
+                "cab": 312,
+                "teacher": "Михайлов И.Д."
+            },
+            {
+                "number": 3,
+                "title": "Физическая культура",
+                "cab": 321,
+                "teacher": "Дмитриев А.Б."
+            }
+        ]
+    },
+    {
+        "name": "4-АСС0-8",
+        "today": [{
+                "number": 1,
+                "title": "Первая пара",
+                "cab": 123,
+                "teacher": "Иванов И.И."
+            },
+            {
+                "number": 3,
+                "title": "Третья пара",
+                "cab": 312,
+                "teacher": "Михайлов И.Д."
+            },
+            {
+                "number": 4,
+                "title": "Четвёртая пара",
+                "cab": 321,
+                "teacher": "Дмитриев А.Б."
+            }
+        ]
+    }
+]
+```
