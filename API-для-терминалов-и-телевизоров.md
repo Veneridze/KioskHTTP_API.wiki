@@ -11,6 +11,20 @@ JSON - Ответ от сервера:
   "id": 7086
 }
 ```
+# Проверка статуса
+
+- `type` = kiosk
+- `mode` = CheckStatus
+- `id` = id устройства, полученный в `reg`
+
+JSON - Ответ от сервера:
+
+```json
+{
+  "status": true,
+}
+```
+
 # Базовая информация
 - `type` = kiosk
 - `mode` = basic
