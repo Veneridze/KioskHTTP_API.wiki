@@ -185,6 +185,23 @@ JSON - Ответ от сервера:
     "terminal"
 ]
 ```
+
+# Список видеороликов
+
+- `type` = kiosk
+- `mode` = videos
+- `id` = id устройства, полученный в `reg`
+
+JSON - Ответ от сервера:
+
+```json
+[
+    "540",
+    "415",
+    "nastavnik"
+]
+```
+
 # Расписание групп
 - `type` = kiosk
 - `mode` = timetable
