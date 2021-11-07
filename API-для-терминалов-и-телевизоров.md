@@ -142,6 +142,32 @@ JSON - Ответ от сервера:
     ]
 }]
 ```
+# Список вкладок (только для терминалов)
+- `type` = kiosk
+- `mode` = NavTabs
+- `id` = id устройства, полученный в `reg`
+
+JSON - Ответ от сервера:
+
+```json
+[
+{
+    title: 'Новости',
+    path: 'pages/news.php',
+    icon: 'rss icon'
+}, 
+{
+    title: 'Расписание',
+    path: 'pages/timetable.php',
+    icon: 'calendar alternate icon'
+}, 
+{
+    title: 'Контакты',
+    path: 'pages/staff.php',
+    icon: 'fa fa-address-book'
+}
+]
+```
 
 # Список новостей
 
