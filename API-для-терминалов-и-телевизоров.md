@@ -152,19 +152,19 @@ JSON - Ответ от сервера:
 ```json
 [
 {
-    "title": 'Новости',
-    "path": 'pages/news.php',
-    "icon": 'rss icon'
+    "title": "Новости",
+    "path": "pages/news.php",
+    "icon": "rss icon"
 }, 
 {
-    "title": 'Расписание',
-    "path": 'pages/timetable.php',
-    "icon": 'calendar alternate icon'
+    "title": "Расписание",
+    "path": "pages/timetable.php",
+    "icon": "calendar alternate icon"
 }, 
 {
-    "title": 'Контакты',
-    "path": 'pages/staff.php',
-    "icon": 'fa fa-address-book'
+    "title": "Контакты",
+    "path": "pages/staff.php",
+    "icon": "fa fa-address-book"
 }
 ]
 ```
